@@ -1,0 +1,116 @@
+/* --- Style général du formulaire --- */
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #5a009c, #b300c9);
+    margin: 0;
+    padding: 40px 0;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+}
+
+/* Conteneur du formulaire */
+form {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(7px);
+    padding: 30px 40px;
+    border-radius: 18px;
+    width: 60%;
+    max-width: 650px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 1.4s ease-in-out;
+}
+
+/* Animation douce à l’apparition */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Fieldset */
+fieldset {
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+/* Légende du fieldset */
+legend {
+    font-size: 20px;
+    font-weight: bold;
+    padding: 5px 12px;
+    background: linear-gradient(90deg, #ff86e6, #b600ff);
+    border-radius: 8px;
+}
+
+/* Labels */
+label {
+    font-size: 17px;
+    font-weight: 500;
+    color: #ffeaff;
+}
+
+/* Inputs texte */
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ffffffaa;
+    margin: 8px 0 18px;
+    font-size: 16px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.85);
+    transition: 0.3s;
+}
+
+/* Effet focus */
+input[type="text"]:focus, textarea:focus {
+    border-color: #ff8df5;
+    box-shadow: 0 0 10px #ff8df5aa;
+}
+
+/* Radio buttons */
+input[type="radio"] {
+    transform: scale(1.2);
+    margin-right: 6px;
+}
+
+/* Zone de texte */
+textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ffffffaa;
+    background: rgba(255, 255, 255, 0.85);
+    font-size: 16px;
+    margin-top: 10px;
+    resize: none;
+}
+
+/* Boutons */
+input[type="submit"],
+input[type="reset"] {
+    background: linear-gradient(90deg, #ff9ef2, #be33ff);
+    color: white;
+    padding: 12px 22px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-right: 10px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+/* Hover boutons */
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Pour un joli texte en gras dans les labels */
+strong {
+    color: #ffe6ff;
+}

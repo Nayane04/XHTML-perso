@@ -1,0 +1,102 @@
+/* page2.css */
+
+/* Palette */
+:root {
+    --black: #000000;
+    --slate: #5d737e;
+    --sunshine: #fff07c;
+    --mint: #f0f7ee;
+    --sage: #87bba2;
+}
+
+/* Global styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--mint);
+    color: var(--black);
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Headings */
+h1 {
+    color: var(--sunshine);
+    background-color: var(--slate);
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+h2 {
+    color: var(--sage);
+    border-bottom: 2px solid var(--slate);
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+h3 {
+    color: var(--slate);
+    font-style: italic;
+}
+
+h4, h5, h6 {
+    color: var(--black);
+}
+
+/* Paragraphs */
+p {
+    background-color: var(--mint);
+    padding: 10px;
+    border-left: 4px solid var(--sage);
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+/* Blockquote */
+blockquote {
+    border-left: 5px solid var(--sunshine);
+    background-color: var(--slate);
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+blockquote p {
+    color: var(--mint);
+    background: none;
+    padding: 0;
+    box-shadow: none;
+}
+
+/* Special container */
+div {
+    background-color: var(--sage);
+    border: 2px solid var(--sunshine);
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 950px;
+    margin: 30px auto;
+    font-family: Arial, sans-serif;
+}
+
+div h4, div p {
+    color: var(--mint);
+}
+
+/* Inline elements */
+em {
+    color: var(--sunshine);
+    font-style: italic;
+}
+
+q {
+    font-style: italic;
+    color: var(--slate);
+}
+
+acronym {
+    border-bottom: 1px dotted var(--black);
+    cursor: help;
+    color: var(--sage);
+}

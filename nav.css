@@ -1,0 +1,41 @@
+/* ===============================
+   STYLE DE LA BARRE DE NAVIGATION
+================================= */
+
+/* Fond général */
+body {
+  background-color: #d9c1e7;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  padding: 20px;
+}
+
+/* Liste de navigation */
+ol {
+  list-style: none;
+  padding: 0;
+}
+
+/* Liens de navigation */
+a {
+  display: block;
+  background-color: #d7a4c7;
+  color: #68066f;
+  text-decoration: none;
+  padding: 12px 20px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Effet au survol */
+a:hover {
+  background-color: #deaada;
+  color: #dd9fe8;
+  transform: translateX(5px);
+}
+
+/* Dernier lien sans marge */
+a:last-child {
+  margin-bottom: 0;
+}

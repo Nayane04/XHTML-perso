@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Accueil</title>
+  <style>
+    /* --- Style général --- */
+    body {
+      background: linear-gradient(135deg, #ffb3f0, #d56fff, #a259ff);
+      font-family: "Poppins", sans-serif;
+      color: #fff;
+      text-align: center;
+      font-size: 22px;
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    /* --- Titre principal --- */
+    h1 {
+      font-size: 48px;
+      letter-spacing: 2px;
+      background: linear-gradient(to right, #ffffff, #ffe1ff, #ffd5fa);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      animation: float 3s ease-in-out infinite alternate;
+    }
+
+    /* --- Paragraphe d'accueil --- */
+    p {
+      font-size: 22px;
+      color: #fff8fe;
+      max-width: 700px;
+      background: rgba(255, 255, 255, 0.15);
+      padding: 15px 25px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    /* --- Animation douce d’apparition --- */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* --- Animation de flottement --- */
+    @keyframes float {
+      from { transform: translateY(0px); }
+      to { transform: translateY(-10px); }
+    }
+
+    /* --- Petit logo décoratif --- */
+    .logo {
+      font-size: 60px;
+      margin-bottom: 10px;
+      animation: float 3s ease-in-out infinite alternate;
+    }
+  </style>
+</head>
+<body>
+  <div class="logo">WELCOME</div>
+  <h1>BIENVENUE SUR MON SITE</h1>
+  <p>Veuillez sélectionner un onglet dans la barre de menu.</p>
+</body>
+</html>

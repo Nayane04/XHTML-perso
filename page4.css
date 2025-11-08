@@ -1,0 +1,114 @@
+/* Style général */
+body {
+  font-family: 'Dancing Script', cursive;
+  background: linear-gradient(135deg, #5b00a0, #30004a);
+  color: #ffe3ff;
+  margin: 40px;
+  line-height: 1.6;
+}
+
+/* Titres */
+h1, h2 {
+  text-align: center;
+  color: #ffb3ec;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+}
+
+h2 {
+  margin-top: 40px;
+  border-bottom: 2px solid #ff9ef0;
+  display: inline-block;
+  padding-bottom: 6px;
+}
+
+/* Paragraphes */
+p {
+  margin: 16px 0;
+  font-size: 18px;
+}
+
+/* Style des listes de base */
+ul, ol, dl {
+  background: rgba(0, 0, 0, 0.25);
+  padding: 20px 30px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+li {
+  margin: 8px 0;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+/* Animation au survol des éléments */
+li:hover {
+  color: #fff0ff;
+  transform: translateX(6px);
+}
+
+/* Définitions (dl, dt, dd) */
+dl {
+  background: rgba(50, 0, 60, 0.35);
+}
+
+dt {
+  font-weight: bold;
+  color: #ffb5f2;
+}
+
+dd {
+  margin-left: 20px;
+  color: #ffdfff;
+  font-style: italic;
+}
+
+/* --- Styles spécifiques des listes --- */
+
+/* Liste avec retrait par défaut */
+ul.retrait {
+  padding-left: 60px;
+}
+
+/* Liste sans retrait */
+ul.pas_de_retrait {
+  list-style-position: inside;
+  padding-left: 10px;
+  background: rgba(60, 0, 70, 0.35);
+}
+
+/* Types de puces */
+ul.cercle {
+  list-style-type: circle;
+}
+
+ul.carre {
+  list-style-type: square;
+}
+
+ul.rien {
+  list-style-type: none;
+}
+
+/* Listes ordonnées spéciales */
+ol.commence_a_zero {
+  list-style-type: decimal-leading-zero;
+}
+
+ol.lettres_minuscules {
+  list-style-type: lower-alpha;
+}
+
+ol.chiffres_romains {
+  list-style-type: upper-roman;
+}
+
+ol.lettres_grecques {
+  list-style-type: lower-greek;
+}
+
+/* Mise en valeur des <em> et <*

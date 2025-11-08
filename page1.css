@@ -1,0 +1,22 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+h3 {
+    background-color: #007BFF; /* Couleur de fond */
+    color: white; /* Couleur du texte */
+    padding: 20px;
+    border-radius: 8px; /* Coins arrondis */
+    text-align: center; /* Centrer le texte */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Ombre */
+}

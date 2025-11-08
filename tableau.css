@@ -1,0 +1,126 @@
+table {
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+table, td {
+  border: 1px solid black;
+  padding: 8px;
+  text-align: center;
+}
+
+
+.rouge {
+  color: red;
+  font-weight: bold;
+}
+
+.caption{
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.positionRGL3{
+    writing-mode: sideways-lr;
+}
+
+.rotate {
+    color: green;
+  transform: rotate(-45deg);
+  display: inline-block; /* nécessaire pour que la rotation s'applique correctement */
+}
+
+.rotate2 {
+    color: green;
+  transform: rotate(45deg);
+  display: inline-block; /* nécessaire pour que la rotation s'applique correctement */
+}
+
+
+:root {
+  --fond: #f0f7ee;
+  --bordure: #87bba2;
+  --texte: #000000;
+  --accent: #5d737e;
+  --highlight: #fff07c;
+}
+
+
+body {
+  background-color: var(--fond);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--texte);
+  padding: 30px;
+}
+
+
+table {
+  width: 80%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  background-color: white;
+  border: 2px solid var(--bordure);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+
+.caption {
+  caption-side: top;
+  font-size: 1.5em;
+  font-weight: bold;
+  color: var(--accent);
+  padding: 10px;
+  background-color: var(--highlight);
+  border-bottom: 2px solid var(--bordure);
+}
+
+/* Table cells */
+td {
+  border: 1px solid var(--bordure);
+  padding: 15px;
+  text-align: center;
+  font-size: 1.1em;
+}
+
+/* Special styles */
+.rouge {
+  font-weight: bold;
+}
+
+.rotate {
+  display: inline-block;
+  transform: rotate(-10deg);
+  color: var(--accent);
+  font-style: italic;
+}
+
+.rotate2 {
+  display: inline-block;
+  transform: rotate(10deg);
+  color: var(--accent);
+  font-style: italic;
+}
+
+.positionRGL3 {
+  background-color: var(--highlight);
+  font-weight: bold;
+  color: var(--texte);
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  table {
+    width: 95%;
+  }
+
+  td {
+    font-size: 1em;
+    padding: 10px;
+  }
+
+  .caption {
+    font-size: 1.2em;
+  }
+}
